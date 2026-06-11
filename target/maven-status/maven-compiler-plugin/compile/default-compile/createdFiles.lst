@@ -1,0 +1,10 @@
+com\example\musicstreamer\Song.class
+com\example\musicstreamer\SongRepository.class
+com\example\musicstreamer\MusicController.class
+com\example\musicstreamer\UserRepository.class
+com\example\musicstreamer\MusicApplication.class
+com\example\musicstreamer\PlaylistController.class
+com\example\musicstreamer\PlaylistRepository.class
+com\example\musicstreamer\User.class
+com\example\musicstreamer\Playlist.class
+com\example\musicstreamer\WebConfig.class
